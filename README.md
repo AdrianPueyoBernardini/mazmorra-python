@@ -27,7 +27,7 @@ Generador de mazmorras aleatorias en **Python**, hecho con **Programación Orien
 
 ---
 
-## ✨ Características
+##  Características
 
 -  **Mapas aleatorios** y reproducibles: la misma semilla da siempre la misma mazmorra.
 -  **Siempre conectada**: todas las salas se pueden alcanzar desde cualquier otra.
